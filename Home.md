@@ -1,22 +1,34 @@
 # Practica 1: Web Scraping
 
 ## 1. Contexto. 
-Explicar en qué contexto se ha recolectado la información. Explique
-por qué el sitio web elegido proporciona dicha información.
-## 2. Definir un título para el dataset. Elegir un título que sea descriptivo.
-## 3. Descripción del dataset. Desarrollar una descripción breve del conjunto de datos
-que se ha extraído (es necesario que esta descripción tenga sentido con el título
-elegido).
+Como analista de datos de la empresa de productos de hogar "AIQUIA" se desea realizar un estudio de mercado de los productos que ofrece de empresas que a partir de notas, de las redes sociales y del boca a boca cada vez tienen cada vez mas resonancia y comienzan a ser competidores relevantes para nuestros negocio.
+
+## 2. Titulo del dataset:
+Competitors_raw_data.
+
+## 3. Descripción del dataset. 
+El dataset obtenido sera un listado de todos los productos ofrecidos por la competencia.
+
 ## 4. Representación gráfica. Presentar esquema o diagrama que identifique el
 dataset visualmente y el proyecto elegido
-## 5. Contenido. Explicar los campos que incluye el dataset, el periodo de tiempo de
-los datos y cómo se ha recogido.
+
+## 5. Contenido. 
+El dataset dispondra de las siguientes variables, las cuales corresponden a todos los productos que actualmente tiene el competidor disponibles en su sitio web:
+- Nombre Producto
+- Precio
+- Categoria
+- Caracteristicas
+- Descripcion
+
+
 ## 6. Agradecimientos. Presentar al propietario del conjunto de datos. Es necesario
 incluir citas de análisis anteriores o, en caso de no haberlas, justificar esta
 búsqueda con análisis similares.
+
 ## 7. Inspiración. Explique por qué es interesante este conjunto de datos y qué
 preguntas se pretenden responder. Es necesario comparar con los análisis
 anteriores presentados en el apartado 6.
+
 ## 8. Licencia. Seleccione una de estas licencias para su dataset y explique el motivo
 de su selección:
 * Released Under CC0: Public Domain License
@@ -25,7 +37,10 @@ de su selección:
 * Database released under Open Database License, individual contents under Database Contents License
 * Other (specified above)
 * Unknown License
-## 9. Código. Adjuntar el código con el que se ha generado el dataset, preferiblemente
-en Python o, alternativamente, en R.
+
+## 9. Código.
+El codigo temporal en proceso de desarrollo y pruebas se encuentra en este repositorio git temporal:
+https://github.com/PythonGreen/hello-world/blob/main/practica1_web_scraping.ipynb
+
 ## 10. Dataset. Publicación del dataset en formato CSV en Zenodo (obtención del DOI)
 con una breve descripción.
