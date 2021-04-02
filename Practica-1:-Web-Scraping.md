@@ -1,5 +1,3 @@
-# Practica 1: Web Scraping
-
 ## 1. Contexto. 
 Como analista de datos de la empresa de productos de hogar "AIQUIA" se desea realizar un estudio de mercado de los productos que ofrece de empresas que a partir de notas, de las redes sociales y del boca a boca cada vez tienen cada vez mas resonancia y comienzan a ser competidores relevantes para nuestros negocio.
 
