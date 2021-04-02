@@ -4,7 +4,7 @@
 Como analista de datos de la empresa de productos de hogar "AIQUIA" se desea realizar un estudio de mercado de los productos que ofrece de empresas que a partir de notas, de las redes sociales y del boca a boca cada vez tienen cada vez mas resonancia y comienzan a ser competidores relevantes para nuestros negocio.
 
 ## 2. Titulo del dataset:
-Competitors_raw_data.
+competitors_raw_data.
 
 ## 3. Descripción del dataset. 
 El dataset obtenido sera un listado de todos los productos ofrecidos por la competencia.
