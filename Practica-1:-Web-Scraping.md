@@ -1,5 +1,5 @@
 ## 1. Contexto. 
-Como analista de datos de la empresa de productos de hogar "AIQUIA" se desea realizar un estudio de mercado de los productos que ofrece de empresas que a partir de notas, de las redes sociales y del boca a boca cada vez tienen cada vez mas resonancia y comienzan a ser competidores relevantes para nuestros negocio.
+Como analista de datos de la empresa de productos de hogar "AIQUIA" se desea realizar un estudio de mercado de los productos ofrecidos por aquellas empresas que a partir de notas en medios de informacion tradicionales, redes sociales y del boca a boca cada vez tienen cada vez mas resonancia y parecen ser competidores relevantes para nuestros negocio. Con este estudio se desea confirmar o no esta hipotesis, y poder asi plantear posibles estrategias de precios o campañas de marketing para mejorar nuestra posiciones. Es por eso que en primera instancia se debera recolectar los datos publicos de sus productos.
 
 ## 2. Titulo del dataset:
 competitors_raw_data.
