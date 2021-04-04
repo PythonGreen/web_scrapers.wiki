@@ -38,7 +38,7 @@ de su selección:
 
 ## 9. Código.
 El codigo temporal en proceso de desarrollo y pruebas se encuentra en este repositorio git temporal:
-https://github.com/PythonGreen/hello-world/blob/main/practica1_web_scraping.ipynb
+https://github.com/PythonGreen/hello-world/tree/main/src
 
 ## 10. Dataset. Publicación del dataset en formato CSV en Zenodo (obtención del DOI)
 con una breve descripción.
