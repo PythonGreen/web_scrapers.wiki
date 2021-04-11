@@ -1,44 +1,52 @@
-## 1. Contexto. 
-Como analista de datos de la empresa de productos de hogar "AIQUIA" se desea realizar un estudio de mercado de los productos ofrecidos por aquellas empresas que a partir de notas en medios de informacion tradicionales, redes sociales y del boca a boca cada vez tienen cada vez mas resonancia y parecen ser competidores relevantes para nuestros negocio. Con este estudio se desea confirmar o no esta hipotesis, y poder asi plantear posibles estrategias de precios o campañas de marketing para mejorar nuestra posiciones. Es por eso que en primera instancia se debera recolectar los datos publicos de sus productos.
+# Practica 1: Web Scraping
 
-## 2. Titulo del dataset:
-competitors_raw_data.
+## Descripción
 
-## 3. Descripción del dataset. 
-El dataset obtenido sera un listado de todos los productos ofrecidos por la competencia.
+Esta práctica se ha realizado bajo el contexto de la asignatura Tipología y ciclo de vida de los datos, perteneciente al Máster en Ciencia de Datos de la Universitat Oberta de Catalunya. En ella, se aplican técnicas de web scraping mediante el lenguaje de programación Python para extraer así datos de la web Muebles LUFE y generar un dataset.
 
-## 4. Representación gráfica. Presentar esquema o diagrama que identifique el
-dataset visualmente y el proyecto elegido
+## Miembros del equipo
 
-## 5. Contenido. 
-El dataset dispondra de las siguientes variables, las cuales corresponden a todos los productos que actualmente tiene el competidor disponibles en su sitio web:
-- Nombre Producto
-- Precio
-- Categoria
-- Caracteristicas
-- Descripcion
+La actividad ha sido realizada de manera individual por **Pablo A. Delgado**.
 
+## Ficheros del código fuente
 
-## 6. Agradecimientos. Presentar al propietario del conjunto de datos. Es necesario
-incluir citas de análisis anteriores o, en caso de no haberlas, justificar esta
-búsqueda con análisis similares.
+- **src/main.py**: punto de entrada al programa. Inicia el proceso de scraping.
+- **src/scraper.py**: contiene la implementación de la clase CompetitorScraper cuyos métodos generan el dataset en formato csv a partir de los datos extraidos de las publicaciones de productos en el sitio web de Muebles LUFE.
 
-## 7. Inspiración. Explique por qué es interesante este conjunto de datos y qué
-preguntas se pretenden responder. Es necesario comparar con los análisis
-anteriores presentados en el apartado 6.
+## Ejecucion del scraper
 
-## 8. Licencia. Seleccione una de estas licencias para su dataset y explique el motivo
-de su selección:
-* Released Under CC0: Public Domain License
-* Released Under CC BY-NC-SA 4.0 License
-* Released Under CC BY-SA 4.0 License
-* Database released under Open Database License, individual contents under Database Contents License
-* Other (specified above)
-* Unknown License
+Para ejecutar el script es necesario tener instalados los siguientes modulos adicionales en python:
 
-## 9. Código.
-El codigo temporal en proceso de desarrollo y pruebas se encuentra en este repositorio git temporal:
-https://github.com/PythonGreen/hello-world/tree/main/src
+    pandas
+    beautifulsoup4
+    requests
+    json
+    
+y para ejecutar el scraper propiamente dicho simplemente realizar esto desde la consola:
 
-## 10. Dataset. Publicación del dataset en formato CSV en Zenodo (obtención del DOI)
-con una breve descripción.
+    python main.py
+    
+O si se desea ejecutar el scraper desde por ej jupyter notebook, se puede ejecutar los siguientes comandos:
+
+    from scrapers import CompetitorScraper
+    
+    scraper = CompetitorScraper()   # creamos una instancia del scraper
+    scraper.scrape()                # ejecutamos el metodo que inicia el proceso de scraping. 
+    
+El tiempo promedio que le toma al scraper recuperar toda la data del sitio es de aproximadamente 40 minutos. Terminado ese tiempo, se puede consultar el resultado del scraping
+desde el panda dataframe resultante, ejecutando por ejemplo:
+
+    scraper.df_data.head()
+    
+Mientras que si desea guardar el dataframe en un fichero csv podemos ejecutar:
+
+    filename = '~/dataset_resultante.csv'
+    scraper.data2csv(filename)
+
+## Recursos
+
+- Subirats, L., Calvo, M. (2019). Web Scraping. Editorial UOC.
+- Masip, D. (2010). El lenguaje Python. Editorial UOC.
+- Tutorial de Github https://guides.github.com/activities/hello-world.
+- Lawson, R. (2015). Web Scraping with Python. Packt Publishing Ltd. Chapter 2. Scraping the Data.
+- Get DOI for a github repo: https://guides.github.com/activities/citable-code/
